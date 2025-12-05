@@ -1,0 +1,9 @@
+<hr>
+
+<footer>
+<p>Website generated using Python Web Page Creator.</p>
+<p>Template elements credited to W3Schools.com.</p>
+</footer>
+
+</body>
+</html>
